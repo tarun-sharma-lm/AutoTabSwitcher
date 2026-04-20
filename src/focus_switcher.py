@@ -10,7 +10,7 @@ class FocusSwitcher:
     restores the window you were actually using.
     """
 
-    def __init__(self, monitors, dwell_time_ms=0):
+    def __init__(self, monitors, dwell_time_ms=500):
         self._monitors = {m.name: m for m in monitors}
         self._dwell_ms = dwell_time_ms
         self._gaze_target = None
